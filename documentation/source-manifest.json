@@ -1,0 +1,49 @@
+{
+  "source": "Six images supplied by the creator in this chat",
+  "authority": "Chinese image originals",
+  "historical_publication_date": null,
+  "files": [
+    {
+      "page": 1,
+      "original_attachment": "codex-clipboard-b046a34d-04cf-41cb-8825-d93f66abb743.webp",
+      "archive_path": "artwork/original-images/gft-01.webp",
+      "sha256": "b2d9a17316e6c7f87815315e78aa81fa6297869df6d06b9ff87feddea40c79ce",
+      "bytes": 879090
+    },
+    {
+      "page": 2,
+      "original_attachment": "codex-clipboard-58b8488b-0cd5-4fa1-93b1-9b954c1f11fe.webp",
+      "archive_path": "artwork/original-images/gft-02.webp",
+      "sha256": "395f3a16c15b179a98f9f9f8f9b150f9af6f7178a4e37f9248e87cf6d8485616",
+      "bytes": 653478
+    },
+    {
+      "page": 3,
+      "original_attachment": "codex-clipboard-23566353-ccb1-4b0e-818c-186e44377982.webp",
+      "archive_path": "artwork/original-images/gft-03.webp",
+      "sha256": "e232ae3d184a26032a4d86cc1ac6ed5dc82fd8a659e89aa5c81bbcc916278d7d",
+      "bytes": 655540
+    },
+    {
+      "page": 4,
+      "original_attachment": "codex-clipboard-eb852be0-850f-435e-8a8a-d6bb50bfeddf.webp",
+      "archive_path": "artwork/original-images/gft-04.webp",
+      "sha256": "e7eda2771163e4cdbdae34545bf36414a1154f7fdc43c37472196f4cf30ecd32",
+      "bytes": 759628
+    },
+    {
+      "page": 5,
+      "original_attachment": "codex-clipboard-326864ba-df07-4f7b-9d69-4e7ec5d35353.webp",
+      "archive_path": "artwork/original-images/gft-05.webp",
+      "sha256": "5d841a6615512a602fd6e340f942f626002c68a2d400e5556ec0263f5b7fd978",
+      "bytes": 720012
+    },
+    {
+      "page": 6,
+      "original_attachment": "codex-clipboard-2dfd750b-b29f-4799-b983-bf7f79ced149.webp",
+      "archive_path": "artwork/original-images/gft-06.webp",
+      "sha256": "7e063747b2ec3faf288c2f29280cd20265dea203fd58408206b109fc1835f00c",
+      "bytes": 684924
+    }
+  ]
+}
